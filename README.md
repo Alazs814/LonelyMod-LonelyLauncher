@@ -1,4 +1,4 @@
-# LonelyModV2 & LonelyLauncher Website: https://lonelylauncher.onrender.com
+# LonelyMod & LonelyLauncher Website: https://lonelylauncher.onrender.com
 
 LonelyLauncher
 
